@@ -19,7 +19,7 @@ Entries are in Tamil dictionary order.
 | `id` | Permanent id |
 | `headword`, `latin` | The word in Tamil script, and its ISO 15919 romanisation, letter for letter. It shows how a word is written, not how it sounds |
 | `kind` | `word`, `form`, `name`, `phrase` or `affix` |
-| `pos` | Part of speech, or null where no source gives one |
+| `pos` | Part of speech, `letter` for the 31 letters of the alphabet, or null where no source gives one |
 | `variants` | Other spellings a source gives |
 | `senses` | The meanings. Each has English (`gloss_en`), Tamil (`gloss_ta`), `synonyms`, `examples`, `form_of`, `registers`, `topics`, places (`used_in`), marks of old texts that use it (`source_refs`) and `flags` |
 | `etymology` | Accounts of origin, never merged. `method` is `crowd` (Wiktionary), `pure-tamil` (the directorate, whose school sets out to show Tamil roots) or `traditional` (older dictionaries) |
@@ -38,7 +38,7 @@ In `words`, `madras_lexicon` says whether an entry uses the Madras Tamil Lexicon
 words = words.filter(lambda row: row["madras_lexicon"] in (None, "to 1930"))
 ```
 
-This leaves 41,575 of the 77,825 entries.
+This leaves 41,606 of the 77,856 entries.
 
 ## Places
 
@@ -64,7 +64,7 @@ Labels that name a community of speakers are left out. No community owns a diale
 
 | Flag | Means | Entries |
 | --- | --- | ---: |
-| `same_spelling` | Another entry has this spelling, or two sources could not be matched | 19,221 |
+| `same_spelling` | Another entry has this spelling, or two sources could not be matched | 19,242 |
 | `gloss_not_aligned` | The page lists Tamil and English meanings without pairing them | 4,694 |
 | `quoted_phrase` | The meaning is a phrase cut from a sentence and may keep a case ending | 845 |
 | `may_end_with_quotation` | The meaning may end with words of a quoted verse | 464 |

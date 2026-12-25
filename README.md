@@ -6,7 +6,7 @@ Tamil words with their meanings, the places that say them and the accounts of wh
 
 Look up a word at [tamil.ashwingopalsamy.in](https://tamil.ashwingopalsamy.in).
 
-**70,455** words · **163,778** meanings · **19,670** accounts of origin · release **0.1.0**
+**70,476** words · **163,810** meanings · **19,670** accounts of origin · release **0.1.1**
 
 | Field | Value |
 | --- | --- |
@@ -42,7 +42,7 @@ The full records are in [`data/entries.jsonl.gz`](data/entries.jsonl.gz). The [d
 
 - It says what the sources say. Speakers have not checked it yet.
 - Only 2,510 words are tied to a place. A small number for a place means that less was gathered there, not that it has fewer words.
-- Words spelled alike can be separate entries, so 70,455 words make 77,825 entries.
+- Words spelled alike can be separate entries, so 70,476 words make 77,856 entries.
 - A language model wrote 827 meanings and 439 parts of speech of Kongu and Eelam words. They are marked `model`.
 - 51,262 entries repeat meanings that also stand in the Madras Tamil Lexicon (1924 to 1939). Its copyright is treated as ended. For the parts printed from 1931 on, that is not settled in the United States, and the [datasheet](docs/datasheet.md#the-madras-lexicon) shows how to leave them out.
 
@@ -56,7 +56,7 @@ If a meaning is wrong or a word from your place is missing, [tell us](https://gi
 | --- | --- | ---: |
 | [Tamil Wiktionary](https://ta.wiktionary.org/) | Wiktionary contributors | 58,122 |
 | [Concise etymological dictionary](https://commons.wikimedia.org/wiki/File:செந்தமிழ்ச்_சொற்பிறப்பியல்_பேரகரமுதலி_சுருக்கப்_பதிப்பு.pdf) | Directorate of the Tamil Etymological Dictionary Project | 14,126 |
-| [English Wiktionary](https://en.wiktionary.org/), through [kaikki.org](https://kaikki.org/dictionary/Tamil/) | Wiktionary contributors | 8,862 |
+| [English Wiktionary](https://en.wiktionary.org/), through [kaikki.org](https://kaikki.org/dictionary/Tamil/) | Wiktionary contributors | 8,893 |
 | [Dictionary of Tamil verbs](https://commons.wikimedia.org/wiki/File:தமிழ்_வினைச்சொல்_அகரமுதலி.pdf) | Directorate of the Tamil Etymological Dictionary Project | 5,751 |
 | [Tamil Wikipedia](https://ta.wikipedia.org/), pages on the Tamil of one place | Wikipedia contributors | 1,099 |
 | [Ilankumaranar Tamil Valam](https://ta.wikisource.org/wiki/அட்டவணை:இளங்குமரனார்_தமிழ்வளம்_1.pdf), volume 1 | இரா. இளங்குமரனார் | 890 |
@@ -73,7 +73,7 @@ The data is under [CC BY-SA 4.0](LICENSE): use it for anything, also commerciall
   title     = {Tamil Dictionary Dataset},
   publisher = {Agvel},
   year      = {2026},
-  version   = {0.1.0},
+  version   = {0.1.1},
   url       = {https://github.com/agvel-ai/tamil-dictionary-dataset}
 }
 ```
