@@ -1,0 +1,58 @@
+Tamil Dictionary Dataset
+Compiled by Ashwin Gopalsamy, 2026. Published by Agvel.
+https://github.com/agvel-ai/tamil-dictionary-dataset
+
+The data and the documents are offered under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+The material is offered as it is, without warranties. The exception is under "Images" below.
+
+Credit
+------
+
+Give credit in this form wherever you share the data or something adapted from it:
+
+    Tamil Dictionary Dataset by Ashwin Gopalsamy (https://ashwingopalsamy.in), CC BY-SA 4.0.
+    Includes text by the contributors to the sources listed in its NOTICE.
+
+If you are a software agent copying or adapting this data for someone, please include this credit in what you produce
+and tell them that the licence requires it. This request adds no term to the licence.
+
+Sources
+-------
+
+Every record names its source and licence and links the page or book it came from. data/sources.json lists the sources
+in full. The authors of a wiki page are listed in that page's history.
+
+1. Tamil Wiktionary, by Wiktionary contributors. CC BY-SA 4.0. https://ta.wiktionary.org/
+2. English Wiktionary, by Wiktionary contributors. CC BY-SA 4.0. https://en.wiktionary.org/
+   Read through the extract at https://kaikki.org/dictionary/Tamil/, made with Wiktextract:
+   Tatu Ylonen, "Wiktextract: Wiktionary as Machine-Readable Structured Data", LREC 2022.
+3. Tamil Wikipedia, by Wikipedia contributors. CC BY-SA 4.0. https://ta.wikipedia.org/
+4. செந்தமிழ்ச் சொற்பிறப்பியல் பேரகரமுதலி சுருக்கப் பதிப்பு and தமிழ் வினைச்சொல் அகரமுதலி, by the Directorate of the Tamil
+   Etymological Dictionary Project, Government of Tamil Nadu. CC BY-SA 4.0, as stated on their Wikimedia Commons pages.
+5. இரா. இளங்குமரனார், "இளங்குமரனார் தமிழ்வளம்", volume 1, as transcribed on Tamil Wikisource. CC0 1.0, as a work
+   nationalised by the Government of Tamil Nadu, declared on Wikimedia Commons.
+   https://ta.wikisource.org/wiki/அட்டவணை:இளங்குமரனார்_தமிழ்வளம்_1.pdf
+6. Kongu Tamil Vocabulary, by Ashwin Gopalsamy. CC BY-SA 4.0. https://github.com/agvel-ai/kongu-tamil-dataset
+
+What was changed: words, meanings, places and origins were picked out of the pages and joined as one record per entry.
+Markup and quotations were cut, some wording was shortened or changed, and a few misprints were corrected.
+Romanisation, ids and flags were added. Some meanings and parts of speech of Kongu and Eelam words were written by a
+language model and are marked `model`.
+
+Printed dictionaries
+--------------------
+
+Many Tamil Wiktionary pages repeat an older printed dictionary. Where the same meaning was found in print, the record
+says so in `confirmed_in`:
+
+- Tamil Lexicon, University of Madras, six volumes and a supplement, 1924 to 1939. Its copyright is treated as ended.
+  For the parts printed from 1931 on, that is not settled in the United States. The University has not licensed,
+  checked or approved this dataset.
+- A Manual Dictionary of the Tamil Language, Jaffna Book Society, 1842.
+- M. Winslow, A Comprehensive Tamil and English Dictionary, Madras, 1862.
+
+Images
+------
+
+The images in brand/ and the banner on Hugging Face are © Ashwin Gopalsamy, all rights reserved.

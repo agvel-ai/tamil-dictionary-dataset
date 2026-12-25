@@ -1,0 +1,35 @@
+name: Correct or add a word
+description: A meaning is wrong, or a word from your place is missing
+title: "Word: "
+body:
+  - type: input
+    id: word
+    attributes:
+      label: The word
+      placeholder: நுளம்பு
+    validations:
+      required: true
+  - type: textarea
+    id: say
+    attributes:
+      label: What should it say?
+      description: The meaning in Tamil or English. If you can, add a sentence as people say it.
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Where is it said?
+      placeholder: Jaffna, Batticaloa, Kongu, Thanjavur, Kumari, Madurai
+  - type: input
+    id: source
+    attributes:
+      label: Where can it be checked?
+      description: A page, a book, or "I say it at home"
+  - type: checkboxes
+    id: licence
+    attributes:
+      label: Licence
+      options:
+        - label: I wrote this myself or may share it, and it may be added to the dataset under CC BY-SA 4.0.
+          required: true

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "enwiktionary",
+    "title": "English Wiktionary",
+    "title_en": "English Wiktionary",
+    "attribution": "Wiktionary contributors. Extracted by kaikki.org with wiktextract (Tatu Ylonen).",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://en.wiktionary.org/",
+    "edition": "dump 2026-10-01",
+    "entries": 8824
+  },
+  {
+    "id": "tawiktionary",
+    "title": "விக்சனரி",
+    "title_en": "Tamil Wiktionary",
+    "attribution": "Tamil Wiktionary contributors.",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://ta.wiktionary.org/",
+    "edition": "dump 2026-12-01",
+    "entries": 58033
+  },
+  {
+    "id": "kongu-dataset",
+    "title": "Kongu Tamil Vocabulary",
+    "title_en": "Kongu Tamil Vocabulary",
+    "attribution": "Kongu Tamil Vocabulary, compiled by Ashwin Gopalsamy, 2026.",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://github.com/agvel-ai/kongu-tamil-dataset",
+    "edition": "2026-12-25",
+    "entries": 424
+  },
+  {
+    "id": "tawiki-list-a",
+    "title": "கொங்கு வட்டார வழக்கு அகராதி",
+    "title_en": "Tamil Wikipedia word list of Kongu usage",
+    "attribution": "Wikipedia contributors",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://ta.wikipedia.org/wiki/கொங்கு_வட்டார_வழக்கு_அகராதி",
+    "edition": "as read for Kongu Tamil Vocabulary",
+    "entries": 252
+  },
+  {
+    "id": "tawiki-list-k",
+    "title": "கொங்குத் தமிழ்",
+    "title_en": "Tamil Wikipedia article on Kongu Tamil, with word lists",
+    "attribution": "Wikipedia contributors",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://ta.wikipedia.org/wiki/கொங்குத்_தமிழ்",
+    "edition": "as read for Kongu Tamil Vocabulary",
+    "entries": 189
+  },
+  {
+    "id": "tawiki-articles",
+    "title": "தமிழ் விக்கிப்பீடியா",
+    "title_en": "Other Tamil Wikipedia articles that mention a regional word",
+    "attribution": "Wikipedia contributors",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://ta.wikipedia.org/",
+    "edition": "as read for Kongu Tamil Vocabulary",
+    "entries": 6
+  },
+  {
+    "id": "kongu-tawiktionary",
+    "title": "தமிழ் விக்சனரி",
+    "title_en": "Tamil Wiktionary",
+    "attribution": "Wiktionary contributors",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://ta.wiktionary.org/",
+    "edition": "as read for Kongu Tamil Vocabulary",
+    "entries": 5
+  },
+  {
+    "id": "kongu-enwiktionary",
+    "title": "English Wiktionary",
+    "title_en": "English Wiktionary, senses labelled Kongu, extracted with kaikki.org",
+    "attribution": "Wiktionary contributors. Extracted by kaikki.org with wiktextract (Tatu Ylonen).",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://en.wiktionary.org/wiki/Category:Kongu_Tamil",
+    "edition": "as read for Kongu Tamil Vocabulary",
+    "entries": 85
+  },
+  {
+    "id": "ilankumaranar-1",
+    "title": "இளங்குமரனார் தமிழ்வளம் 1",
+    "title_en": "Ilankumaranar Tamil Valam, volume 1, a regional usage dictionary on Tamil Wikisource",
+    "attribution": "இரா. இளங்குமரனார்; nationalised by the Government of Tamil Nadu, as declared on Wikimedia Commons",
+    "licence": "CC0-1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://ta.wikisource.org/wiki/அட்டவணை:இளங்குமரனார்_தமிழ்வளம்_1.pdf",
+    "edition": "as read for Kongu Tamil Vocabulary",
+    "entries": 45
+  },
+  {
+    "id": "tawiki-places",
+    "title": "தமிழ் விக்கிப்பீடியா",
+    "title_en": "Tamil Wikipedia articles on the Tamil of one place",
+    "attribution": "Wikipedia contributors",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://ta.wikipedia.org/",
+    "edition": "the revision on each record",
+    "entries": 751
+  },
+  {
+    "id": "ilankumaranar-places",
+    "title": "இளங்குமரனார் தமிழ்வளம் 1",
+    "title_en": "Ilankumaranar Tamil Valam, volume 1, a regional usage dictionary on Tamil Wikisource",
+    "attribution": "இரா. இளங்குமரனார்; nationalised by the Government of Tamil Nadu, as declared on Wikimedia Commons",
+    "licence": "CC0-1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://ta.wikisource.org/wiki/அட்டவணை:இளங்குமரனார்_தமிழ்வளம்_1.pdf",
+    "edition": "the revision on each record",
+    "entries": 845
+  },
+  {
+    "id": "directorate-abridged",
+    "title": "செந்தமிழ்ச் சொற்பிறப்பியல் பேரகரமுதலி சுருக்கப் பதிப்பு",
+    "title_en": "Concise edition of the comprehensive etymological dictionary, Directorate of the Tamil Etymological Dictionary Project",
+    "attribution": "செந்தமிழ்ச் சொற்பிறப்பியல் அகரமுதலித் திட்ட இயக்ககம், Government of Tamil Nadu; licence as stated on the Wikimedia Commons file page",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:%E0%AE%9A%E0%AF%86%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%9A%E0%AF%8D_%E0%AE%9A%E0%AF%8A%E0%AE%B1%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%B1%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D_%E0%AE%AA%E0%AF%87%E0%AE%B0%E0%AE%95%E0%AE%B0%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AE%BF_%E0%AE%9A%E0%AF%81%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AE%A4%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81.pdf",
+    "edition": "no year printed",
+    "entries": 14126
+  },
+  {
+    "id": "directorate-verbs",
+    "title": "தமிழ் வினைச்சொல் அகரமுதலி",
+    "title_en": "Tamil verbal dictionary, Directorate of the Tamil Etymological Dictionary Project",
+    "attribution": "செந்தமிழ்ச் சொற்பிறப்பியல் அகரமுதலித் திட்ட இயக்ககம், Government of Tamil Nadu; licence as stated on the Wikimedia Commons file page",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D_%E0%AE%B5%E0%AE%BF%E0%AE%A9%E0%AF%88%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AF%8A%E0%AE%B2%E0%AF%8D_%E0%AE%85%E0%AE%95%E0%AE%B0%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AE%BF.pdf",
+    "edition": "no year printed",
+    "entries": 5751
+  },
+  {
+    "id": "eelam-tawiktionary",
+    "title": "தமிழ் விக்சனரி: ஈழத் தமிழ்ச் சொற்கள்",
+    "title_en": "Tamil Wiktionary, pages on Eelam Tamil words",
+    "attribution": "Tamil Wiktionary contributors",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://ta.wiktionary.org/",
+    "edition": "2026-12-25",
+    "entries": 92
+  },
+  {
+    "id": "eelam-tawiki",
+    "title": "தமிழ் விக்கிப்பீடியா: ஈழத் தமிழ்ச் சொற்கள்",
+    "title_en": "Tamil Wikipedia, pages on Eelam Tamil words",
+    "attribution": "Tamil Wikipedia contributors",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://ta.wikipedia.org/",
+    "edition": "2026-12-25",
+    "entries": 44
+  },
+  {
+    "id": "eelam-project",
+    "title": "திட்டம் சேர்த்த ஈழச் சொற்கள்",
+    "title_en": "Eelam Tamil words added by the project, with no open source yet",
+    "attribution": "This project",
+    "licence": "CC-BY-SA-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": null,
+    "edition": "2026-12-25",
+    "entries": 25
+  }
+]
